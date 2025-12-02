@@ -64,7 +64,7 @@ foreach ($cart_items as $item) {
                                     <p class="text-muted mb-0">by <?php echo htmlspecialchars($item['author']); ?></p>
                                 </div>
                                 <div class="col-md-2">
-                                    <p class="mb-0">$<?php echo number_format($item['price'], 2); ?></p>
+                                    <p class="mb-0">Rs. <?php echo number_format($item['price'], 2); ?></p>
                                 </div>
                                 <div class="col-md-2">
                                     <div class="input-group">
@@ -86,7 +86,7 @@ foreach ($cart_items as $item) {
                                     </div>
                                 </div>
                                 <div class="col-md-2">
-                                    <p class="mb-0 fw-bold">$<?php echo number_format($item['price'] * $item['quantity'], 2); ?></p>
+                                    <p class="mb-0 fw-bold">Rs. <?php echo number_format($item['price'] * $item['quantity'], 2); ?></p>
                                 </div>
                                 <div class="col-md-1">
                                     <form method="POST" action="actions/remove_from_cart.php">
@@ -110,7 +110,7 @@ foreach ($cart_items as $item) {
                     <div class="card-body">
                         <div class="d-flex justify-content-between mb-2">
                             <span>Subtotal:</span>
-                            <span>$<?php echo number_format($total_amount, 2); ?></span>
+                            <span>Rs. <?php echo number_format($total_amount, 2); ?></span>
                         </div>
                         <div class="d-flex justify-content-between mb-2">
                             <span>Shipping:</span>
@@ -119,7 +119,7 @@ foreach ($cart_items as $item) {
                         <hr>
                         <div class="d-flex justify-content-between mb-3">
                             <strong>Total:</strong>
-                            <strong>$<?php echo number_format($total_amount, 2); ?></strong>
+                            <strong>Rs. <?php echo number_format($total_amount, 2); ?></strong>
                         </div>
                         <div class="d-grid">
                             <a href="index.php?page=checkout" class="btn btn-primary">

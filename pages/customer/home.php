@@ -102,7 +102,7 @@ $categories = $stmt->fetchAll(PDO::FETCH_COLUMN);
                             <p class="card-text flex-grow-1"><?php echo substr(htmlspecialchars($book['description']), 0, 100); ?>...</p>
                             <div class="mt-auto">
                                 <div class="d-flex justify-content-between align-items-center mb-3">
-                                    <h6 class="text-primary mb-0">$<?php echo number_format($book['price'], 2); ?></h6>
+                                    <h6 class="text-primary mb-0">Rs. <?php echo number_format($book['price'], 2); ?></h6>
                                     <small class="text-muted">Stock: <?php echo $book['stock']; ?></small>
                                 </div>
                                 <div class="d-grid gap-2">

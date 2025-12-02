@@ -157,7 +157,7 @@ $user_trend = $stmt->fetchAll();
         <div class="col-12">
             <div class="card">
                 <div class="card-header bg-primary text-white">
-                    <h5><i class="fas fa-dollar-sign"></i> Sales Reports</h5>
+                    <h5><i class="fas fa-rupee-sign"></i> Sales Reports</h5>
                 </div>
                 <div class="card-body">
                     <!-- Sales Overview Cards -->
@@ -166,7 +166,7 @@ $user_trend = $stmt->fetchAll();
                             <div class="card bg-success text-white">
                                 <div class="card-body">
                                     <h6>Total Sales</h6>
-                                    <h4>$<?php echo number_format($sales_overview['total_sales'] ?? 0, 2); ?></h4>
+                                    <h4>Rs. <?php echo number_format($sales_overview['total_sales'] ?? 0, 2); ?></h4>
                                     <small><?php echo $sales_overview['total_orders'] ?? 0; ?> Orders</small>
                                 </div>
                             </div>
@@ -175,7 +175,7 @@ $user_trend = $stmt->fetchAll();
                             <div class="card bg-info text-white">
                                 <div class="card-body">
                                     <h6>Today</h6>
-                                    <h4>$<?php echo number_format($sales_today['total_sales'] ?? 0, 2); ?></h4>
+                                    <h4>Rs. <?php echo number_format($sales_today['total_sales'] ?? 0, 2); ?></h4>
                                     <small><?php echo $sales_today['total_orders'] ?? 0; ?> Orders</small>
                                 </div>
                             </div>
@@ -184,7 +184,7 @@ $user_trend = $stmt->fetchAll();
                             <div class="card bg-warning text-white">
                                 <div class="card-body">
                                     <h6>This Week</h6>
-                                    <h4>$<?php echo number_format($sales_week['total_sales'] ?? 0, 2); ?></h4>
+                                    <h4>Rs. <?php echo number_format($sales_week['total_sales'] ?? 0, 2); ?></h4>
                                     <small><?php echo $sales_week['total_orders'] ?? 0; ?> Orders</small>
                                 </div>
                             </div>
@@ -193,7 +193,7 @@ $user_trend = $stmt->fetchAll();
                             <div class="card bg-danger text-white">
                                 <div class="card-body">
                                     <h6>This Month</h6>
-                                    <h4>$<?php echo number_format($sales_month['total_sales'] ?? 0, 2); ?></h4>
+                                    <h4>Rs. <?php echo number_format($sales_month['total_sales'] ?? 0, 2); ?></h4>
                                     <small><?php echo $sales_month['total_orders'] ?? 0; ?> Orders</small>
                                 </div>
                             </div>
@@ -218,7 +218,7 @@ $user_trend = $stmt->fetchAll();
                                             <tr>
                                                 <td><span class="badge bg-secondary"><?php echo ucfirst($status['status']); ?></span></td>
                                                 <td><?php echo $status['count']; ?></td>
-                                                <td>$<?php echo number_format($status['total'], 2); ?></td>
+                                                <td>Rs. <?php echo number_format($status['total'], 2); ?></td>
                                             </tr>
                                         <?php endforeach; ?>
                                     </tbody>
@@ -241,7 +241,7 @@ $user_trend = $stmt->fetchAll();
                                             <tr>
                                                 <td><?php echo date('M Y', strtotime($trend['month'] . '-01')); ?></td>
                                                 <td><?php echo $trend['order_count']; ?></td>
-                                                <td>$<?php echo number_format($trend['total_sales'], 2); ?></td>
+                                                <td>Rs. <?php echo number_format($trend['total_sales'], 2); ?></td>
                                             </tr>
                                         <?php endforeach; ?>
                                         <?php if (empty($monthly_trend)): ?>
@@ -293,7 +293,7 @@ $user_trend = $stmt->fetchAll();
                                                     <td><?php echo htmlspecialchars($book['title']); ?></td>
                                                     <td><?php echo htmlspecialchars($book['author']); ?></td>
                                                     <td><?php echo $book['total_sold']; ?></td>
-                                                    <td>$<?php echo number_format($book['total_revenue'], 2); ?></td>
+                                                    <td>Rs. <?php echo number_format($book['total_revenue'], 2); ?></td>
                                                 </tr>
                                                 <?php $rank++; ?>
                                             <?php endforeach; ?>
@@ -435,7 +435,7 @@ $user_trend = $stmt->fetchAll();
                                                     <td><?php echo htmlspecialchars($customer['name']); ?></td>
                                                     <td><?php echo htmlspecialchars($customer['email']); ?></td>
                                                     <td><?php echo $customer['order_count']; ?></td>
-                                                    <td>$<?php echo number_format($customer['total_spent'], 2); ?></td>
+                                                    <td>Rs. <?php echo number_format($customer['total_spent'], 2); ?></td>
                                                 </tr>
                                             <?php endforeach; ?>
                                         <?php endif; ?>

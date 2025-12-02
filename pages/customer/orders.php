@@ -59,7 +59,7 @@ $orders = $stmt->fetchAll();
                                     <span class="badge bg-secondary"><?php echo ucfirst($order['status']); ?></span>
                                 <?php endif; ?>
                                 <br>
-                                <strong>$<?php echo number_format($order['total_amount'], 2); ?></strong>
+                                <strong>Rs. <?php echo number_format($order['total_amount'], 2); ?></strong>
                             </div>
                         </div>
                         <div class="card-body">

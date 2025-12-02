@@ -47,7 +47,7 @@ if (!$book) {
                     </div>
                     
                     <div class="mb-4">
-                        <h3 class="text-primary">$<?php echo number_format($book['price'], 2); ?></h3>
+                        <h3 class="text-primary">Rs. <?php echo number_format($book['price'], 2); ?></h3>
                         <p class="text-muted">
                             <i class="fas fa-box"></i> Stock: <?php echo $book['stock']; ?> available
                         </p>

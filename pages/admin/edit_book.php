@@ -139,7 +139,7 @@ if (!$book) {
                         <?php endif; ?>
                         <h6><?php echo htmlspecialchars($book['title']); ?></h6>
                         <p class="text-muted">by <?php echo htmlspecialchars($book['author']); ?></p>
-                        <p class="text-primary fw-bold">$<?php echo number_format($book['price'], 2); ?></p>
+                        <p class="text-primary fw-bold">Rs. <?php echo number_format($book['price'], 2); ?></p>
                     </div>
                 </div>
             </div>

@@ -159,7 +159,7 @@ $total_users = $stmt->fetch()['total_users'];
                                             <td><?php echo htmlspecialchars($book['title']); ?></td>
                                             <td><?php echo htmlspecialchars($book['author']); ?></td>
                                             <td><span class="badge bg-secondary"><?php echo htmlspecialchars($book['category']); ?></span></td>
-                                            <td>$<?php echo number_format($book['price'], 2); ?></td>
+                                            <td>Rs. <?php echo number_format($book['price'], 2); ?></td>
                                             <td><?php echo $book['stock']; ?></td>
                                             <td>
                                                 <?php if ($book['is_active']): ?>

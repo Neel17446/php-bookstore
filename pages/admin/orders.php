@@ -80,7 +80,7 @@ function getOrderItems($pdo, $order_id) {
                                 <div class="text-end">
                                     <span class="badge bg-warning text-dark">Pending Approval</span>
                                     <br>
-                                    <strong class="fs-5">$<?php echo number_format($order['total_amount'], 2); ?></strong>
+                                    <strong class="fs-5">Rs. <?php echo number_format($order['total_amount'], 2); ?></strong>
                                 </div>
                             </div>
                         </div>
@@ -131,15 +131,15 @@ function getOrderItems($pdo, $order_id) {
                                                             </div>
                                                         </td>
                                                         <td><?php echo $item['quantity']; ?></td>
-                                                        <td>$<?php echo number_format($item['price'], 2); ?></td>
-                                                        <td>$<?php echo number_format($item['quantity'] * $item['price'], 2); ?></td>
+                                                        <td>Rs. <?php echo number_format($item['price'], 2); ?></td>
+                                                        <td>Rs. <?php echo number_format($item['quantity'] * $item['price'], 2); ?></td>
                                                     </tr>
                                                 <?php endforeach; ?>
                                             </tbody>
                                             <tfoot>
                                                 <tr>
                                                     <th colspan="3" class="text-end">Total:</th>
-                                                    <th>$<?php echo number_format($order['total_amount'], 2); ?></th>
+                                                    <th>Rs. <?php echo number_format($order['total_amount'], 2); ?></th>
                                                 </tr>
                                             </tfoot>
                                         </table>
@@ -184,7 +184,7 @@ function getOrderItems($pdo, $order_id) {
                                             </div>
                                             <p class="mb-0"><strong>Order #<?php echo str_pad($order['id'], 6, '0', STR_PAD_LEFT); ?></strong></p>
                                             <p class="mb-0">Customer: <strong><?php echo htmlspecialchars($order['user_name']); ?></strong></p>
-                                            <p class="mb-0">Total Amount: <strong>$<?php echo number_format($order['total_amount'], 2); ?></strong></p>
+                                            <p class="mb-0">Total Amount: <strong>Rs. <?php echo number_format($order['total_amount'], 2); ?></strong></p>
                                         </div>
                                         <div class="modal-footer">
                                             <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
@@ -223,7 +223,7 @@ function getOrderItems($pdo, $order_id) {
                                             </div>
                                             <p class="mb-0"><strong>Order #<?php echo str_pad($order['id'], 6, '0', STR_PAD_LEFT); ?></strong></p>
                                             <p class="mb-0">Customer: <strong><?php echo htmlspecialchars($order['user_name']); ?></strong></p>
-                                            <p class="mb-0">Total Amount: <strong>$<?php echo number_format($order['total_amount'], 2); ?></strong></p>
+                                            <p class="mb-0">Total Amount: <strong>Rs. <?php echo number_format($order['total_amount'], 2); ?></strong></p>
                                         </div>
                                         <div class="modal-footer">
                                             <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">

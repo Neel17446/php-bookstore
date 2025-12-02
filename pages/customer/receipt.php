@@ -159,15 +159,15 @@ $order_items = $stmt->fetchAll();
                                                 <small class="text-muted">by <?php echo htmlspecialchars($item['author']); ?></small>
                                             </td>
                                             <td class="text-center"><?php echo $item['quantity']; ?></td>
-                                            <td class="text-end">$<?php echo number_format($item['price'], 2); ?></td>
-                                            <td class="text-end"><strong>$<?php echo number_format($item['quantity'] * $item['price'], 2); ?></strong></td>
+                                            <td class="text-end">Rs. <?php echo number_format($item['price'], 2); ?></td>
+                                            <td class="text-end"><strong>Rs. <?php echo number_format($item['quantity'] * $item['price'], 2); ?></strong></td>
                                         </tr>
                                     <?php endforeach; ?>
                                 </tbody>
                                 <tfoot class="table-light">
                                     <tr>
                                         <td colspan="4" class="text-end"><strong>Subtotal:</strong></td>
-                                        <td class="text-end"><strong>$<?php echo number_format($order['total_amount'], 2); ?></strong></td>
+                                        <td class="text-end"><strong>Rs. <?php echo number_format($order['total_amount'], 2); ?></strong></td>
                                     </tr>
                                     <tr>
                                         <td colspan="4" class="text-end"><strong>Shipping:</strong></td>
@@ -175,7 +175,7 @@ $order_items = $stmt->fetchAll();
                                     </tr>
                                     <tr class="table-primary">
                                         <td colspan="4" class="text-end"><strong>Total Amount:</strong></td>
-                                        <td class="text-end"><strong class="fs-5">$<?php echo number_format($order['total_amount'], 2); ?></strong></td>
+                                        <td class="text-end"><strong class="fs-5">Rs. <?php echo number_format($order['total_amount'], 2); ?></strong></td>
                                     </tr>
                                 </tfoot>
                             </table>

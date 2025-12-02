@@ -89,10 +89,10 @@ foreach ($cart_items as $item) {
                                             <span>Qty: <?php echo $item['quantity']; ?></span>
                                         </div>
                                         <div class="col-md-2">
-                                            <span>$<?php echo number_format($item['price'], 2); ?></span>
+                                            <span>Rs. <?php echo number_format($item['price'], 2); ?></span>
                                         </div>
                                         <div class="col-md-2">
-                                            <strong>$<?php echo number_format($item['price'] * $item['quantity'], 2); ?></strong>
+                                            <strong>Rs. <?php echo number_format($item['price'] * $item['quantity'], 2); ?></strong>
                                         </div>
                                     </div>
                                 <?php endforeach; ?>
@@ -126,7 +126,7 @@ foreach ($cart_items as $item) {
                 <div class="card-body">
                     <div class="d-flex justify-content-between mb-2">
                         <span>Subtotal:</span>
-                        <span>$<?php echo number_format($total_amount, 2); ?></span>
+                        <span>Rs. <?php echo number_format($total_amount, 2); ?></span>
                     </div>
                     <div class="d-flex justify-content-between mb-2">
                         <span>Shipping:</span>
@@ -135,7 +135,7 @@ foreach ($cart_items as $item) {
                     <hr>
                     <div class="d-flex justify-content-between mb-3">
                         <strong>Total:</strong>
-                        <strong>$<?php echo number_format($total_amount, 2); ?></strong>
+                        <strong>Rs. <?php echo number_format($total_amount, 2); ?></strong>
                     </div>
                     <div class="alert alert-info">
                         <i class="fas fa-info-circle"></i>

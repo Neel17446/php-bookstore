@@ -1,14 +1,10 @@
 <?php
-// Database setup script
-// Run this once to set up the database and create an admin user
 
 require_once 'config/database.php';
 
 try {
-    // Read and execute the schema
     $sql = file_get_contents('database/schema.sql');
     
-    // Split by semicolon and execute each statement
     $statements = explode(';', $sql);
     
     foreach ($statements as $statement) {
@@ -18,7 +14,6 @@ try {
         }
     }
     
-    // Create a default admin user (you should change this password!)
     $admin_password = password_hash('admin123', PASSWORD_DEFAULT);
     $stmt = $pdo->prepare("INSERT INTO users (name, email, phone, password, is_active) VALUES (?, ?, ?, ?, ?)");
     $stmt->execute(['Admin User', 'admin@bookstore.com', '1234567890', $admin_password, 1]);
